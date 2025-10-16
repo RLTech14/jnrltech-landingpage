@@ -1,0 +1,15 @@
+node_modules
+.next
+coverage
+tests
+*.test.ts
+*.test.tsx
+*.spec.ts
+jest.config.js
+jest.setup.js
+playwright.config.ts
+.git
+.cursor
+README-TESTING.md
+TESTING-IMPLEMENTATION-SUMMARY.md
+dry-cleaning-template-2.html
